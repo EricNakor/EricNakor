@@ -138,11 +138,11 @@ graph TD
 
 ## ✍️ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [DoEatFit 초보 UX 개선기 &lpar;1편&rpar;: 메뉴가 아니라 오늘 할 일](https://ericna.pages.dev/%F0%9F%91%BBProject/%F0%9F%8F%8B%EF%B8%8FDo-Eat-Fit/%F0%9F%A7%AD%EC%B4%88%EB%B3%B4-UX-%EA%B0%9C%EC%84%A0%EA%B8%B0/DoEatFit-%EC%B4%88%EB%B3%B4-UX-%EA%B0%9C%EC%84%A0%EA%B8%B0-1---%EB%A9%94%EB%89%B4%EA%B0%80-%EC%95%84%EB%8B%88%EB%9D%BC-%EC%98%A4%EB%8A%98-%ED%95%A0-%EC%9D%BC) - 2026-10-24
+- [DoEatFit 초보 UX 개선기 &lpar;2편&rpar;: 다주 플래너가 남긴 1주차](https://ericna.pages.dev/%F0%9F%91%BBProject/%F0%9F%8F%8B%EF%B8%8FDo-Eat-Fit/%F0%9F%A7%AD%EC%B4%88%EB%B3%B4-UX-%EA%B0%9C%EC%84%A0%EA%B8%B0/DoEatFit-%EC%B4%88%EB%B3%B4-UX-%EA%B0%9C%EC%84%A0%EA%B8%B0-2---%EB%8B%A4%EC%A3%BC-%ED%94%8C%EB%9E%98%EB%84%88%EA%B0%80-%EB%82%A8%EA%B8%B4-1%EC%A3%BC%EC%B0%A8) - 2026-10-24
 - [Kubernetes 기초 &lpar;1편&rpar;: 선언과 조정 루프](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBDevelop/%E2%98%B8%EF%B8%8FKubernetes/%EA%B8%B0%EC%B4%88/Kubernetes-%EA%B8%B0%EC%B4%88-1---%EC%84%A0%EC%96%B8%EA%B3%BC-%EC%A1%B0%EC%A0%95-%EB%A3%A8%ED%94%84) - 2026-09-30
 - [Kubernetes 기초 &lpar;2편&rpar;: Pod 와 프로브](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBDevelop/%E2%98%B8%EF%B8%8FKubernetes/%EA%B8%B0%EC%B4%88/Kubernetes-%EA%B8%B0%EC%B4%88-2---Pod-%EC%99%80-%ED%94%84%EB%A1%9C%EB%B8%8C) - 2026-09-30
-- [Kubernetes 기초 &lpar;3편&rpar;: Deployment 와 롤링 업데이트](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBDevelop/%E2%98%B8%EF%B8%8FKubernetes/%EA%B8%B0%EC%B4%88/Kubernetes-%EA%B8%B0%EC%B4%88-3---Deployment-%EC%99%80-%EB%A1%A4%EB%A7%81-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8) - 2026-09-30
-- [Kubernetes 기초 &lpar;4편&rpar;: Service 와 DNS](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBDevelop/%E2%98%B8%EF%B8%8FKubernetes/%EA%B8%B0%EC%B4%88/Kubernetes-%EA%B8%B0%EC%B4%88-4---Service-%EC%99%80-DNS) - 2026-09-30
-- [Kubernetes 기초 &lpar;5편&rpar;: Ingress 와 Gateway API](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBDevelop/%E2%98%B8%EF%B8%8FKubernetes/%EA%B8%B0%EC%B4%88/Kubernetes-%EA%B8%B0%EC%B4%88-5---Ingress-%EC%99%80-Gateway-API) - 2026-09-30<!-- BLOG-POST-LIST:END -->
+- [Kubernetes 기초 &lpar;3편&rpar;: Deployment 와 롤링 업데이트](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBDevelop/%E2%98%B8%EF%B8%8FKubernetes/%EA%B8%B0%EC%B4%88/Kubernetes-%EA%B8%B0%EC%B4%88-3---Deployment-%EC%99%80-%EB%A1%A4%EB%A7%81-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8) - 2026-09-30<!-- BLOG-POST-LIST:END -->
 
 <p align="right">
   <a href="https://ericna.pages.dev"><img src="https://img.shields.io/badge/Check_Out_My_Latest_Posts-00D1FF?style=for-the-badge&logoColor=white" /></a>
