@@ -1,140 +1,116 @@
 <div align="center">
 
-# 🌌 Na Junho (나준호)
-### "소프트웨어 개발부터 탄탄한 인프라 구축까지, 경계 없는 최적화를 추구합니다."
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:00D1FF&height=180&section=header&text=Na%20Junho&fontColor=FFFFFF&fontSize=56&fontAlignY=36&desc=%EC%BD%94%EB%93%9C%EB%B6%80%ED%84%B0%20%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0%EA%B9%8C%EC%A7%80%2C%20%EC%A7%81%EC%A0%91%20%EB%A7%8C%EB%93%A4%EA%B3%A0%20%EC%A7%81%EC%A0%91%20%EC%9A%B4%EC%98%81%ED%95%A9%EB%8B%88%EB%8B%A4&descAlignY=58&descSize=18" alt="Na Junho — 코드부터 클러스터까지, 직접 만들고 직접 운영합니다" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D1FF&center=true&vCenter=true&width=500&lines=Spring+Boot+%26+Next.js+Developer;HomeLab+%26+Infra+Enthusiast;Problem+Solver+;Continuous+Learner" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D1FF&center=true&vCenter=true&width=560&lines=Kotlin+%C2%B7+Spring+Boot+%C2%B7+Next.js;k3s+%C2%B7+ArgoCD+%C2%B7+GitOps+HomeLab;3+services+in+production%2C+self-hosted" alt="Kotlin · Spring Boot · Next.js / k3s · ArgoCD · GitOps HomeLab / 3 services in production, self-hosted" />
 
-<p align="center">
-  <a href="https://ericna.pages.dev"><img src="https://img.shields.io/badge/Blog-00D1FF?style=for-the-badge&logo=obsidian&logoColor=white" alt="Blog"></a>
-  <a href="mailto:ericna130@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://www.linkedin.com/in/junho-na-771005157"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://komarev.com/ghpvc/?username=EricNakor&label=Profile%20Visitors&color=00D1FF&style=for-the-badge" alt="profile visitors"/>
+<p>
+  <a href="https://ericna.pages.dev"><img src="https://img.shields.io/badge/Blog-ericna.pages.dev-00D1FF?style=flat-square&logo=obsidian&logoColor=white" alt="Blog"></a>
+  <a href="mailto:ericna130@gmail.com"><img src="https://img.shields.io/badge/Gmail-ericna130-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://www.linkedin.com/in/junho-na-771005157"><img src="https://img.shields.io/badge/LinkedIn-Junho_Na-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://komarev.com/ghpvc/?username=EricNakor&label=Visitors&color=00D1FF&style=flat-square" alt="profile visitors">
 </p>
-
----
 
 </div>
 
-## 👨‍💻 About Me
-- 🚀 **Full-Stack Developer**: Spring Boot와 Next.js를 주력으로, 확장 가능하고 유지보수가 쉬운 서비스를 만듭니다.
-- 🛡️ **Self-Hoster**: Proxmox 기반의 프라이빗 클라우드를 직접 구축하여 최신 기술들을 실험하고 실제 서비스에 적용합니다.
-- ⚡ **Security-Minded**: 네트워크 세분화와 터널링 기술을 통해 보안과 접근성의 균형을 고려한 아키텍처를 지향합니다.
+## 👋 About
 
----
+서비스를 **기획·개발하고, 그 서비스가 도는 서버까지 직접 운영**합니다.
+지금은 실사용자가 있는 웹 서비스 세 개를 자체 구축한 k3s 클러스터 위에서 GitOps 로 배포·관측하고 있어요.
+
+- 🧩 **Full-Stack** — Kotlin/Java · Spring Boot 4 백엔드와 Next.js 16 · React 19 프론트엔드를 함께 만듭니다.
+- ☸️ **Self-Hosted Platform** — Proxmox 위 k3s 를 Terraform·Ansible 로 세우고, ArgoCD·Sealed Secrets 로 선언적으로 운영합니다.
+- 🔭 **Observability First** — 지표·알림을 먼저 깔고, 장애는 추측이 아니라 측정으로 원인을 좁힙니다.
+- ✍️ **Write it down** — 겪은 문제와 결정의 근거를 [블로그](https://ericna.pages.dev)에 남깁니다.
+
+## 🚀 Services in Production
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🏋️ <a href="https://doeatfit.org">DoEatFit</a></h3>
+      <sub>식단 기록·목표 칼로리·운동 기록과 PT 수업·수강권 관리까지 묶은 건강 관리 플랫폼</sub>
+      <br><br>
+      <code>Kotlin</code> <code>Spring Boot 4</code> <code>Kotlin JDSL</code> <code>Flyway</code> <code>MySQL</code> <code>Redis</code> <code>Meilisearch</code> <code>Next.js 16</code> <code>React Query</code> <code>OpenTelemetry</code>
+      <br><br>
+      <sub>Java → Kotlin 전면 전환, OpenAPI 스펙으로 프론트 타입 생성, 캐시 정책 단일 등록표</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌏 <a href="https://steel.choisintl.co">Chois International</a></h3>
+      <sub>철강·수산물 무역사의 다국어 기업 사이트와 문의 접수·CMS</sub>
+      <br><br>
+      <code>Java</code> <code>Spring Boot 4</code> <code>PostgreSQL</code> <code>Redis</code> <code>ShedLock</code> <code>Next.js 16</code> <code>Zustand</code> <code>Tailwind 4</code>
+      <br><br>
+      <sub>사이트·CMS 분리, 메뉴·다국어 콘텐츠를 관리자에서 직접 운영</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🏠 <a href="https://www.theseoulhouse.com">The Seoul House</a></h3>
+      <sub>서울 게스트하우스의 다국어 소개·예약 문의 사이트</sub>
+      <br><br>
+      <code>Kotlin</code> <code>Spring Boot 4</code> <code>PostgreSQL</code> <code>Flyway</code> <code>Redis</code> <code>Next.js 16</code> <code>shadcn/ui</code> <code>Tailwind 4</code>
+      <br><br>
+      <sub>Kotlin 백엔드, 예약 문의 흐름과 SEO 설정을 관리자에서 편집</sub>
+    </td>
+  </tr>
+</table>
+
+> 세 서비스 모두 같은 틀로 운영합니다 — `app → GHCR 이미지 → infra 저장소 → ArgoCD 동기화`, 오브젝트 스토리지는 S3 호환 SeaweedFS, 시크릿은 Sealed Secrets.
+
+## 🏗️ HomeLab Platform
+
+> 미니 PC 기반 Proxmox 두 대. 운영 클러스터와 실험·개인용 클러스터를 물리적으로 나눴습니다.
+
+```mermaid
+flowchart TB
+    U(["👤 Users"]) --> CF["☁️ Cloudflare · DNS / WAF / TLS"]
+    CF --> FW["🛡️ OPNsense · Firewall / IPS"]
+    GH["🐙 GitHub · Actions → GHCR, infra repos"]
+
+    subgraph PROD["🖥️ pve-prod — Proxmox · k3s (server 1 · worker 2)"]
+        GW["Envoy Gateway"] --> APPS["DoEatFit · Chois · Seoul House<br/>back · front · DB · Redis · Search"]
+        ARGO["ArgoCD"] -->|sync| APPS
+        APPS --- S3[("SeaweedFS (S3)")]
+        APPS --- PV[("Longhorn PV")]
+        OBS["Prometheus · Alloy · Grafana<br/>Alertmanager → Telegram"] -.->|scrape| APPS
+    end
+
+    subgraph NAS["💾 pve-nas — Proxmox"]
+        TN["TrueNAS · storage"]
+        MINI["k3s-mini · personal, LAN-only"]
+    end
+
+    FW --> GW
+    FW -.->|LAN| MINI
+    GH -->|GitOps| ARGO
+```
+
+- **Provisioning** — Terraform 으로 VM 을, Ansible 로 k3s 노드(server 1 · worker 2)를 구성합니다.
+- **Delivery** — GitHub Actions 가 이미지를 GHCR 로 올리고, infra 저장소의 변경을 ArgoCD 가 클러스터에 맞춥니다.
+- **Secrets** — 평문 시크릿은 저장소에 두지 않습니다. Sealed Secrets 로 봉인하고, 봉인 키는 따로 백업·복원 리허설을 합니다.
+- **Ops** — 알림은 Telegram 으로 받고, 겪은 장애는 회고로 남겨 같은 실수를 막는 장치로 바꿉니다.
 
 ## 🛠️ Tech Stack
 
-### ⚙️ Backend
-[![My Skills](https://skillicons.dev/icons?i=java,spring,kotlin,gradle,hibernate&perline=10)](https://skillicons.dev)
+| 영역 | 도구 |
+|---|---|
+| **Backend** | <img src="https://skillicons.dev/icons?i=kotlin,java,spring,gradle,mysql,postgres,redis" alt="Kotlin, Java, Spring, Gradle, MySQL, PostgreSQL, Redis" height="40"> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vitest" alt="TypeScript, React, Next.js, Tailwind, Vitest" height="40"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"> |
+| **Infra** | <img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,ansible,linux,cloudflare,githubactions" alt="Kubernetes, Docker, Terraform, Ansible, Linux, Cloudflare, GitHub Actions" height="40"> <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox"> <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="ArgoCD"> <img src="https://img.shields.io/badge/Envoy-AC6199?style=flat-square&logo=envoyproxy&logoColor=white" alt="Envoy"> |
+| **Observability** | <img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus, Grafana" height="40"> <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry"> |
+| **Also** | <img src="https://skillicons.dev/icons?i=python,fastapi,idea,vscode,git,obsidian,figma" alt="Python, FastAPI, IntelliJ IDEA, VS Code, Git, Obsidian, Figma" height="40"> |
 
-### 🎨 Frontend
-[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,electron&perline=10)](https://skillicons.dev)
+## 📂 More
 
-### 🗄️ Database & Storage
-[![My Skills](https://skillicons.dev/icons?i=mysql,postgres,redis,minio&perline=10)](https://skillicons.dev)
+- **k3s-homelab** — 위 홈랩 플랫폼의 IaC·GitOps 저장소 (`Terraform`, `Ansible`, `ArgoCD`) · 비공개
+- **[DaLabel](https://github.com/EricNakor/Dalabel)** — 데이터 라벨링 웹 서비스 팀 프로젝트 (`Java`, `Spring Framework`)
+- **[Algorithm](https://github.com/EricNakor/codingTest_Backjoon)** — 백준 문제 풀이 (`Java`)
+- **Flowright** — 노드 기반 흐름 에디터 (`TypeScript`, `React`, `Electron`) · 보관됨
 
-### 🌐 DevOps & Infrastructure
-[![My Skills](https://skillicons.dev/icons?i=docker,githubactions,linux,cloudflare,nginx&perline=10)](https://skillicons.dev)
-
-### 📊 Monitoring & Observability
-[![My Skills](https://skillicons.dev/icons?i=prometheus,grafana&perline=10)](https://skillicons.dev)
-
-### 🛠️ Tools & Productivity
-[![My Skills](https://skillicons.dev/icons?i=idea,webstorm,vscode,eclipse,git,github,postman,figma,obsidian,notion&perline=10)](https://skillicons.dev)
-
----
-
-## 🏗️ Private Infrastructure Architecture
-> 보안과 성능의 균형을 위해 논리적으로 분리된 2개의 네트워크 세그먼트를 운영하고 있습니다.
-
-```mermaid
-graph TD
-    %% Internet & External Access
-    ISP((🌐 ISP)) --> MODEM{ISP Modem}
-    CLIENT[📱 External Client] <--> CF[☁️ Cloudflare]
-    
-    %% HomeLab Segment
-    subgraph HomeLab ["🧪 HomeLab (Isolated Branch)"]
-        MODEM -- "Public IP" --> OPN[🛡️ OPNsense Firewall]
-        OPN -- "Private IP" --> MINI[🖥️ Minisforum UM870 Slim]
-        
-        subgraph ProdServices ["🚀 Prod Services (LXC)"]
-            MINI --> S1["DoEatFit"]
-            MINI --> S2["ChoisIntl"]
-            MINI --> S3["SeoulHouse"]
-            MINI --> MON["Loki / Prom / Grafana"]
-        end
-    end
-    
-    %% Connection from Cloudflare
-    CF <-->|":443"| MINI
-
-    %% HomeNet Segment
-    subgraph HomeNet ["🏠 HomeNet (General Use)"]
-        MODEM -- "Public IP" --> MESH1[📡 MESH Router 1]
-        MESH1 -- "Private IP" --> HUB[🔌 Switch HUB]
-        
-        HUB --> NAS["💾 Synology NAS"]
-        HUB --> OD1["All other devices"]
-        subgraph NAS_Services ["🏠 Home Services"]
-            NAS --> PH[Pi-hole]
-            NAS --> HA[Home Assistant]
-            NAS --> ZB[Zigbee2MQTT]
-        end
-        
-        HUB -- "Private IP" --> MESH2[📡 MESH Router 2]
-        MESH2 --> OD2["All other devices"]
-    end
-```
-
----
-
-## 🚀 Featured Projects
-
-### 🥗 [DoEatFit](http://www.doeatfit.org)
-- **Concept**: 개인 맞춤형 식단 추천 및 운동 가이드 웹 애플리케이션
-- **Tech Stack**: `Spring Boot`, `Next.js`, `TypeScript`, `React`, `JPA`, `QueryDSL`, `Redis`, `MinIO`, `Meilesearch`, `Grafana`, `Loki`, `Prometheus`, `Tempo`, `MySQL`, `Github Action`
-- **Keywords**: #Observability #Optimization #Customization
-
-### 🏗️ [Chois International](http://steel.choisintl.co)
-- **Concept**: 다국어 지원 철강 무역 회사 기업용 반응형 웹사이트
-- **Tech Stack**: `Spring Boot`, `Next.js`, `TypeScript`, `React`, `JPA`, `Redis`, `MinIO`, `Swagger`, `Github Action`, `PostgreSQL`
-- **Keywords**: #GlobalTrade #ResponsiveWeb #CorporateIdentity
-
-### 🏠 [The Seoul House](http://www.theseoulhouse.com)
-- **Concept**: 예약 관리가 가능한 BnB 서비스 웹사이트
-- **Tech Stack**: `Kotlin`, `Spring Boot`, `Next.js`, `React`, `JPA`, `Redis`, `MinIO`, `TypeScript`, `PostgreSQL`, `GithubAction`
-- **Keywords**: #ReservationSystem #Multilingual #KotlinBackend
-
-### 📑 [Flowright](https://github.com/EricNakor/Flowright)
-- **Concept**: 노드 기반의 흐름 시각화 및 에디터 도구
-- **Tech Stack**: `TypeScript`, `React`, `Tailwind CSS`, `Electron`
-- **Keywords**: #FlowEditor #NodeBased #Visualization
-
----
-
-## 📂 Other Projects
-- **DaLabel**: 데이터 라벨링 웹 서비스 (`Java`, `Spring Framework Legacy`)
-- **Algorithm & Data Structure**: 백준(BOJ) 문제 풀이 레포지토리 (`Java`)
-
----
-
-## 📊 Statistics & Activities
+## 📊 Contributions
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EricNakor&layout=compact&theme=tokyonight" alt="Langs" />
+  <img src="https://streak-stats.demolab.com/?user=EricNakor&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EricNakor&show_icons=true&theme=tokyonight&rank_icon=github" alt="Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EricNakor&theme=tokyonight" alt="Streak" />
-</p>
-
----
 
 ## ✍️ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
@@ -144,12 +120,6 @@ graph TD
 - [Kubernetes 기초 &lpar;2편&rpar;: Pod 와 프로브](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBdevelop/%E2%98%B8%EF%B8%8Fkubernetes/%EA%B8%B0%EC%B4%88/kubernetes-%EA%B8%B0%EC%B4%88-2---pod-%EC%99%80-%ED%94%84%EB%A1%9C%EB%B8%8C) - 2026-09-30
 - [Kubernetes 기초 &lpar;3편&rpar;: Deployment 와 롤링 업데이트](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBdevelop/%E2%98%B8%EF%B8%8Fkubernetes/%EA%B8%B0%EC%B4%88/kubernetes-%EA%B8%B0%EC%B4%88-3---deployment-%EC%99%80-%EB%A1%A4%EB%A7%81-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8) - 2026-09-30<!-- BLOG-POST-LIST:END -->
 
-<p align="right">
-  <a href="https://ericna.pages.dev"><img src="https://img.shields.io/badge/Check_Out_My_Latest_Posts-00D1FF?style=for-the-badge&logoColor=white" /></a>
-</p>
+<p align="right"><a href="https://ericna.pages.dev">더 읽기 →</a></p>
 
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00D1FF&height=120&section=footer" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D1FF,100:0B1220&height=110&section=footer" alt="" width="100%" />
