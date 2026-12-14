@@ -16,7 +16,7 @@
 ## 👋 About
 
 서비스를 **기획·개발하고, 그 서비스가 도는 서버까지 직접 운영**합니다.
-지금은 실사용자가 있는 웹 서비스 세 개를 자체 구축한 k3s 클러스터 위에서 GitOps 로 배포·관측하고 있어요.
+지금은 운영 중인 웹 서비스 세 개를 자체 구축한 k3s 클러스터 위에서 GitOps 로 배포·관측하고 있어요.
 
 - 🧩 **Full-Stack** — Kotlin/Java · Spring Boot 4 백엔드와 Next.js 16 · React 19 프론트엔드를 함께 만듭니다.
 - ☸️ **Self-Hosted Platform** — Proxmox 위 k3s 를 Terraform·Ansible 로 세우고, ArgoCD·Sealed Secrets 로 선언적으로 운영합니다.
@@ -45,7 +45,7 @@
     </td>
     <td width="33%" valign="top">
       <h3>🏠 <a href="https://www.theseoulhouse.com">The Seoul House</a></h3>
-      <sub>서울 게스트하우스의 다국어 소개·예약 문의 사이트</sub>
+      <sub>서울 BnB 의 다국어 소개·예약 문의 사이트</sub>
       <br><br>
       <code>Kotlin</code> <code>Spring Boot 4</code> <code>PostgreSQL</code> <code>Flyway</code> <code>Redis</code> <code>Next.js 16</code> <code>shadcn/ui</code> <code>Tailwind 4</code>
       <br><br>
@@ -58,7 +58,7 @@
 
 ## 🏗️ HomeLab Platform
 
-> 미니 PC 기반 Proxmox 두 대. 운영 클러스터와 실험·개인용 클러스터를 물리적으로 나눴습니다.
+> Proxmox 호스트 두 대. 운영 클러스터와 개인용 클러스터를 물리적으로 나눴습니다.
 
 ```mermaid
 flowchart TB
@@ -71,7 +71,7 @@ flowchart TB
         ARGO["ArgoCD"] -->|sync| APPS
         APPS --- S3[("SeaweedFS (S3)")]
         APPS --- PV[("Longhorn PV")]
-        OBS["Prometheus · Alloy · Grafana<br/>Alertmanager → Telegram"] -.->|scrape| APPS
+        OBS["Prometheus · Alloy · Grafana<br/>Alertmanager → Telegram"] -.->|metrics| APPS
     end
 
     subgraph NAS["💾 pve-nas — Proxmox"]
@@ -80,7 +80,7 @@ flowchart TB
     end
 
     FW --> GW
-    FW -.->|LAN| MINI
+    FW ~~~ MINI
     GH -->|GitOps| ARGO
 ```
 
