@@ -112,6 +112,19 @@ flowchart TB
   <img src="https://streak-stats.demolab.com/?user=EricNakor&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </p>
 
+## 📚 Blog Series
+
+세 서비스를 만들고 운영하며 쓴 기록입니다.
+
+| 시리즈 | 편 | 내용 |
+|---|:-:|---|
+| [☸️ DoEatFit k3s 운영기](https://ericna.pages.dev/%F0%9F%91%BBproject/%F0%9F%8F%8B%EF%B8%8Fdo-eat-fit/%E2%98%B8%EF%B8%8Fk3s-%EC%9A%B4%EC%98%81%EA%B8%B0/doeatfit-k3s-%EC%9A%B4%EC%98%81%EA%B8%B0-1---%EB%8B%A8%EC%9D%BC-%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C-k3s%EB%A1%9C) | 7 | 단일 서버에서 k3s 로 옮긴 뒤 배포·시크릿·네트워크·장애가 어떻게 바뀌었나 |
+| [🧭 DoEatFit 초보 UX 개선기](https://ericna.pages.dev/%F0%9F%91%BBproject/%F0%9F%8F%8B%EF%B8%8Fdo-eat-fit/%F0%9F%A7%AD%EC%B4%88%EB%B3%B4-ux-%EA%B0%9C%EC%84%A0%EA%B8%B0/doeatfit-%EC%B4%88%EB%B3%B4-ux-%EA%B0%9C%EC%84%A0%EA%B8%B0-1---%EB%A9%94%EB%89%B4%EA%B0%80-%EC%95%84%EB%8B%88%EB%9D%BC-%EC%98%A4%EB%8A%98-%ED%95%A0-%EC%9D%BC) | 2 | "초보에게 불친절하다" 는 피드백을 가설로 쪼개 조사한 과정 |
+| [🚢 Chois Intl](https://ericna.pages.dev/%F0%9F%91%BBproject/%F0%9F%9A%A2choisintl/chois-intl-1---%EB%91%90-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%82%AC%EC%9D%B4%ED%8A%B8%EB%A5%BC-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%ED%95%98%EB%82%98%EB%A1%9C) | 6 | 두 브랜드 사이트를 인스턴스 하나로 서빙하는 멀티테넌트 사이트와 CMS |
+| [🏨 The Seoul House](https://ericna.pages.dev/%F0%9F%91%BBproject/%F0%9F%8F%A8theseoulhouse/the-seoul-house-1---inquiry-first) | 5 | 결제 없는 예약 사이트, iCal 동기화, Turnstile 직접 구현 |
+
+**기초 스터디** — [Kubernetes (8)](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBdevelop/%E2%98%B8%EF%B8%8Fkubernetes/%EA%B8%B0%EC%B4%88/kubernetes-%EA%B8%B0%EC%B4%88-1---%EC%84%A0%EC%96%B8%EA%B3%BC-%EC%A1%B0%EC%A0%95-%EB%A3%A8%ED%94%84) · [인프라 (8)](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBdevelop/%F0%9F%96%A5%EF%B8%8Fdevops/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B8%B0%EC%B4%88/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B8%B0%EC%B4%88-1---%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EB%8A%94-%EA%B0%80%EC%83%81%EB%A8%B8%EC%8B%A0%EC%9D%B4-%EC%95%84%EB%8B%88%EB%8B%A4) · [Java (8)](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBdevelop/%E2%98%95java/%EA%B8%B0%EC%B4%88/%EC%B2%B4%ED%81%AC-%EC%98%88%EC%99%B8%EC%99%80-%EC%96%B8%EC%B2%B4%ED%81%AC-%EC%98%88%EC%99%B8) · [Kotlin (7)](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBdevelop/%F0%9F%9F%A3kotlin/1.-kotlin-%EC%9D%98-null-%EC%95%88%EC%A0%84%EC%84%B1) · [SQL (7)](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBdevelop/%F0%9F%97%83%EF%B8%8Fdb/sql/sql-%EA%B8%B0%EC%B4%88-1---%EC%93%B0%EB%8A%94-%EC%88%9C%EC%84%9C%EC%99%80-%EC%8B%A4%ED%96%89%EB%90%98%EB%8A%94-%EC%88%9C%EC%84%9C%EB%8A%94-%EB%8B%A4%EB%A5%B4%EB%8B%A4) · [JavaScript (7)](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBdevelop/%F0%9F%9F%A8javascript/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EA%B8%B0%EC%B4%88-1---%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%A3%A8%ED%94%84) · [TypeScript (7)](https://ericna.pages.dev/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBdevelop/%F0%9F%94%B7typescript/typescript-%EA%B8%B0%EC%B4%88-1---%EA%B5%AC%EC%A1%B0%EB%A1%9C-%ED%8C%90%EB%8B%A8%ED%95%98%EB%8A%94-%ED%83%80%EC%9E%85)
+
 ## ✍️ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
 - [DoEatFit 초보 UX 개선기 &lpar;1편&rpar;: 메뉴가 아니라 오늘 할 일](https://ericna.pages.dev/%F0%9F%91%BBproject/%F0%9F%8F%8B%EF%B8%8Fdo-eat-fit/%F0%9F%A7%AD%EC%B4%88%EB%B3%B4-ux-%EA%B0%9C%EC%84%A0%EA%B8%B0/doeatfit-%EC%B4%88%EB%B3%B4-ux-%EA%B0%9C%EC%84%A0%EA%B8%B0-1---%EB%A9%94%EB%89%B4%EA%B0%80-%EC%95%84%EB%8B%88%EB%9D%BC-%EC%98%A4%EB%8A%98-%ED%95%A0-%EC%9D%BC) - 2026-10-24
