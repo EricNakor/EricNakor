@@ -58,36 +58,10 @@
 
 ## HomeLab Platform
 
-> Proxmox 호스트 두 대. 운영 클러스터와 개인용 클러스터를 물리적으로 나눴습니다.
-
-```mermaid
-flowchart TB
-    U(["Users"]) --> CF["Cloudflare · DNS / WAF / TLS"]
-    CF --> FW["OPNsense · Firewall / IPS"]
-    GH["GitHub · Actions → GHCR, infra repos"]
-
-    subgraph PROD["pve-prod — Proxmox · k3s (server 1 · worker 2)"]
-        GW["Envoy Gateway"] --> APPS["DoEatFit · Chois · Seoul House<br/>back · front · DB · Redis · Search"]
-        ARGO["ArgoCD"] -->|sync| APPS
-        APPS --- S3[("SeaweedFS (S3)")]
-        APPS --- PV[("Longhorn PV")]
-        OBS["Prometheus · Alloy · Grafana<br/>Alertmanager → Telegram"] -.->|metrics| APPS
-    end
-
-    subgraph NAS["pve-nas — Proxmox"]
-        TN["TrueNAS · storage"]
-        MINI["k3s-mini · personal, LAN-only"]
-    end
-
-    FW --> GW
-    FW ~~~ MINI
-    GH -->|GitOps| ARGO
-```
-
-- **Provisioning** — Terraform 으로 VM 을, Ansible 로 k3s 노드(server 1 · worker 2)를 구성합니다.
+- **Provisioning** — Terraform 으로 VM 을, Ansible 로 k3s 노드를 구성합니다.
 - **Delivery** — GitHub Actions 가 이미지를 GHCR 로 올리고, infra 저장소의 변경을 ArgoCD 가 클러스터에 맞춥니다.
-- **Secrets** — 평문 시크릿은 저장소에 두지 않습니다. Sealed Secrets 로 봉인하고, 봉인 키는 따로 백업·복원 리허설을 합니다.
-- **Ops** — 알림은 Telegram 으로 받고, 겪은 장애는 회고로 남겨 같은 실수를 막는 장치로 바꿉니다.
+- **Secrets** — 평문 시크릿은 저장소에 두지 않고 Sealed Secrets 로 봉인합니다.
+- **Ops** — 지표와 알림으로 상태를 보고, 겪은 장애는 회고로 남겨 같은 실수를 막는 장치로 바꿉니다.
 
 ## Tech Stack
 
@@ -105,12 +79,6 @@ flowchart TB
 - **[DaLabel](https://github.com/EricNakor/Dalabel)** — 데이터 라벨링 웹 서비스 팀 프로젝트 (`Java`, `Spring Framework`)
 - **[Algorithm](https://github.com/EricNakor/codingTest_Backjoon)** — 백준 문제 풀이 (`Java`)
 - **Flowright** — 노드 기반 흐름 에디터 (`TypeScript`, `React`, `Electron`) · 보관됨
-
-## Contributions
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=EricNakor&theme=tokyonight&hide_border=true" alt="GitHub streak">
-</p>
 
 ## Blog Series
 
