@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:00D1FF&height=180&section=header&text=Na%20Junho&fontColor=FFFFFF&fontSize=56&fontAlignY=36&desc=%EC%BD%94%EB%93%9C%EB%B6%80%ED%84%B0%20%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0%EA%B9%8C%EC%A7%80%2C%20%EC%A7%81%EC%A0%91%20%EB%A7%8C%EB%93%A4%EA%B3%A0%20%EC%A7%81%EC%A0%91%20%EC%9A%B4%EC%98%81%ED%95%A9%EB%8B%88%EB%8B%A4&descAlignY=58&descSize=18" alt="Na Junho — 코드부터 클러스터까지, 직접 만들고 직접 운영합니다" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:00D1FF&height=180&section=header&text=Na%20Junho&fontColor=FFFFFF&fontSize=56&fontAlignY=42" alt="Na Junho" width="100%" />
+
+**코드부터 클러스터까지,<br>직접 만들고 직접 운영합니다**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D1FF&center=true&vCenter=true&width=560&lines=Kotlin+%C2%B7+Spring+Boot+%C2%B7+Next.js;k3s+%C2%B7+ArgoCD+%C2%B7+GitOps+HomeLab;3+services+in+production%2C+self-hosted" alt="Kotlin · Spring Boot · Next.js / k3s · ArgoCD · GitOps HomeLab / 3 services in production, self-hosted" />
 
@@ -25,34 +27,26 @@
 
 ## Services in Production
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://doeatfit.org">DoEatFit</a></h3>
-      <sub>식단 기록·목표 칼로리·운동 기록과 PT 수업·수강권 관리까지 묶은 건강 관리 플랫폼</sub>
-      <br><br>
-      <code>Kotlin</code> <code>Spring Boot 4</code> <code>Kotlin JDSL</code> <code>Flyway</code> <code>MySQL</code> <code>Redis</code> <code>Meilisearch</code> <code>Next.js 16</code> <code>React Query</code> <code>OpenTelemetry</code>
-      <br><br>
-      <sub>Java → Kotlin 전면 전환, OpenAPI 스펙으로 프론트 타입 생성, 캐시 정책 단일 등록표</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://steel.choisintl.co">Chois International</a></h3>
-      <sub>철강·수산물 무역사의 다국어 기업 사이트와 문의 접수·CMS</sub>
-      <br><br>
-      <code>Java</code> <code>Spring Boot 4</code> <code>PostgreSQL</code> <code>Redis</code> <code>ShedLock</code> <code>Next.js 16</code> <code>Zustand</code> <code>Tailwind 4</code>
-      <br><br>
-      <sub>사이트·CMS 분리, 메뉴·다국어 콘텐츠를 관리자에서 직접 운영</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://www.theseoulhouse.com">The Seoul House</a></h3>
-      <sub>서울 BnB 의 다국어 소개·예약 문의 사이트</sub>
-      <br><br>
-      <code>Kotlin</code> <code>Spring Boot 4</code> <code>PostgreSQL</code> <code>Flyway</code> <code>Redis</code> <code>Next.js 16</code> <code>shadcn/ui</code> <code>Tailwind 4</code>
-      <br><br>
-      <sub>Kotlin 백엔드, 예약 문의 흐름과 SEO 설정을 관리자에서 편집</sub>
-    </td>
-  </tr>
-</table>
+### [DoEatFit](https://doeatfit.org)
+
+식단 기록·목표 칼로리·운동 기록과 PT 수업·수강권 관리까지 묶은 건강 관리 플랫폼
+
+- Java → Kotlin 전면 전환, OpenAPI 스펙으로 프론트 타입 생성, 캐시 정책 단일 등록표
+- `Kotlin` `Spring Boot 4` `Kotlin JDSL` `Flyway` `MySQL` `Redis` `Meilisearch` `Next.js 16` `React Query` `OpenTelemetry`
+
+### [Chois International](https://steel.choisintl.co)
+
+철강·수산물 무역사의 다국어 기업 사이트와 문의 접수·CMS
+
+- 사이트·CMS 분리, 메뉴·다국어 콘텐츠를 관리자에서 직접 운영
+- `Java` `Spring Boot 4` `PostgreSQL` `Redis` `ShedLock` `Next.js 16` `Zustand` `Tailwind 4`
+
+### [The Seoul House](https://www.theseoulhouse.com)
+
+서울 BnB 의 다국어 소개·예약 문의 사이트
+
+- Kotlin 백엔드, 예약 문의 흐름과 SEO 설정을 관리자에서 편집
+- `Kotlin` `Spring Boot 4` `PostgreSQL` `Flyway` `Redis` `Next.js 16` `shadcn/ui` `Tailwind 4`
 
 > 세 서비스 모두 같은 틀로 운영합니다 — `app → GHCR 이미지 → infra 저장소 → ArgoCD 동기화`, 오브젝트 스토리지는 S3 호환 SeaweedFS, 시크릿은 Sealed Secrets.
 
@@ -67,11 +61,11 @@
 
 | 영역 | 도구 |
 |---|---|
-| **Backend** | <img src="https://skillicons.dev/icons?i=kotlin,java,spring,gradle,mysql,postgres,redis" alt="Kotlin, Java, Spring, Gradle, MySQL, PostgreSQL, Redis" height="40"> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vitest" alt="TypeScript, React, Next.js, Tailwind, Vitest" height="40"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"> |
-| **Infra** | <img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,ansible,linux,cloudflare,githubactions" alt="Kubernetes, Docker, Terraform, Ansible, Linux, Cloudflare, GitHub Actions" height="40"> <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox"> <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="ArgoCD"> <img src="https://img.shields.io/badge/Envoy-AC6199?style=flat-square&logo=envoyproxy&logoColor=white" alt="Envoy"> |
-| **Observability** | <img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus, Grafana" height="40"> <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry"> |
-| **Also** | <img src="https://skillicons.dev/icons?i=python,fastapi,idea,vscode,git,obsidian,figma" alt="Python, FastAPI, IntelliJ IDEA, VS Code, Git, Obsidian, Figma" height="40"> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin" height="32"> <img src="https://skillicons.dev/icons?i=java" alt="Java" height="32"> <img src="https://skillicons.dev/icons?i=spring" alt="Spring" height="32"> <img src="https://skillicons.dev/icons?i=gradle" alt="Gradle" height="32"> <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="32"> <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" height="32"> <img src="https://skillicons.dev/icons?i=redis" alt="Redis" height="32"> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" height="32"> <img src="https://skillicons.dev/icons?i=react" alt="React" height="32"> <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" height="32"> <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind" height="32"> <img src="https://skillicons.dev/icons?i=vitest" alt="Vitest" height="32"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"> |
+| **Infra** | <img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" height="32"> <img src="https://skillicons.dev/icons?i=docker" alt="Docker" height="32"> <img src="https://skillicons.dev/icons?i=terraform" alt="Terraform" height="32"> <img src="https://skillicons.dev/icons?i=ansible" alt="Ansible" height="32"> <img src="https://skillicons.dev/icons?i=linux" alt="Linux" height="32"> <img src="https://skillicons.dev/icons?i=cloudflare" alt="Cloudflare" height="32"> <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" height="32"> <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox"> <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="ArgoCD"> <img src="https://img.shields.io/badge/Envoy-AC6199?style=flat-square&logo=envoyproxy&logoColor=white" alt="Envoy"> |
+| **Observability** | <img src="https://skillicons.dev/icons?i=prometheus" alt="Prometheus" height="32"> <img src="https://skillicons.dev/icons?i=grafana" alt="Grafana" height="32"> <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry"> |
+| **Also** | <img src="https://skillicons.dev/icons?i=python" alt="Python" height="32"> <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" height="32"> <img src="https://skillicons.dev/icons?i=idea" alt="IntelliJ IDEA" height="32"> <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" height="32"> <img src="https://skillicons.dev/icons?i=git" alt="Git" height="32"> <img src="https://skillicons.dev/icons?i=obsidian" alt="Obsidian" height="32"> <img src="https://skillicons.dev/icons?i=figma" alt="Figma" height="32"> |
 
 ## More
 
